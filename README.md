@@ -17,3 +17,7 @@ We skipped 2024 because we were lazy.
 ## 2025
 
 In the [2025](./2025) edition, we also got lazy and decided to do it in c# because it is the language we know best. The hardest part for me was never the language to begin with, but the problem solving part. Still, I would not redo a bash or foxpro day.
+
+## 2026
+
+My Christmas gift to myself is code without AI, for the first time in months. Let's see how rusty I am! Here comes [2026](./2026)
